@@ -206,9 +206,6 @@ Personal portfolio built with **Jaspr** — Dart beyond mobile, running on the w
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vsaravananc&theme=tokyonight&hide_border=true&background=0d0221&ring=ff2a6d&fire=f9f002&currStreakLabel=05d9e8" alt="GitHub streak"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vsaravananc&theme=tokyo-night&hide_border=true&bg_color=0d0221&color=05d9e8&line=ff2a6d&point=f9f002" width="100%" alt="Contribution activity graph"/>
 
 <br/>
 
